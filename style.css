@@ -1,0 +1,80 @@
+body {
+    background-color: #2e7d32;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+#game-container {
+    width: 950px;
+    padding: 20px;
+}
+
+#ui-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.left-group, .foundations {
+    display: flex;
+    gap: 20px;
+}
+
+.slot {
+    width: 100px;
+    height: 145px;
+    border: 2px dashed rgba(255,255,255,0.15);
+    border-radius: 8px;
+    position: relative;
+    background-color: rgba(0,0,0,0.05);
+}
+
+#tableau {
+    display: flex;
+    justify-content: space-between;
+}
+
+.column {
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+}
+
+.karta-img {
+    width: 100px;
+    height: 145px;
+    border-radius: 6px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+    margin-bottom: -115px; 
+    background-color: white; /* Tło ratunkowe */
+    transition: transform 0.1s;
+    user-select: none;
+}
+
+.karta-img:last-child {
+    margin-bottom: 0;
+}
+
+.foundations .slot .karta-img {
+    margin-bottom: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#deck-pile, #waste-pile {
+    cursor: pointer;
+}
+
+.draggable {
+    cursor: grab;
+}
+
+.draggable:active {
+    cursor: grabbing;
+}

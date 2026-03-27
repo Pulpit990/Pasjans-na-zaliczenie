@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mój Pasjans Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-top">
+            <div class="left-group">
+                <div id="deck-pile" class="slot" title="Kliknij, aby dobrać lub zresetować talię"></div>
+                <div id="waste-pile" class="slot"></div>
+            </div>
+            <div class="foundations">
+                <div id="f-H" class="slot" data-suit="H"></div>
+                <div id="f-D" class="slot" data-suit="D"></div>
+                <div id="f-C" class="slot" data-suit="C"></div>
+                <div id="f-S" class="slot" data-suit="S"></div>
+            </div>
+        </div>
+
+        <div id="tableau"></div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <button onclick="nowaGra()" style="padding: 10px 20px; cursor: pointer; border-radius: 5px; border: none; font-weight: bold;">NOWA GRA</button>
+        </div>
+    </div>
+    <script src="tasowanie.js"></script>
+</body>
+</html>
